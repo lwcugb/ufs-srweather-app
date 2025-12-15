@@ -199,7 +199,14 @@
 ###
 # chemical tracers advected by FV3
 ###
-#"gfs_dyn",          "co",            "co",            "fv3_history",  "all",  .false.,  "none",  2
+"gfs_dyn",          "so2",            "so2",          "fv3_history",  "all",  .false.,  "none",  2
+"gfs_dyn",          "aso4j",          "aso4j",        "fv3_history",  "all",  .false.,  "none",  2
+"gfs_dyn",          "seas1",          "seas1",        "fv3_history",  "all",  .false.,  "none",  2
+"gfs_dyn",          "seas2",          "seas2",        "fv3_history",  "all",  .false.,  "none",  2
+"gfs_dyn",          "seas3",          "seas3",        "fv3_history",  "all",  .false.,  "none",  2
+"gfs_dyn",          "seas4",          "seas4",        "fv3_history",  "all",  .false.,  "none",  2
+"gfs_dyn",          "seas5",          "seas5",        "fv3_history",  "all",  .false.,  "none",  2
+#"gfs_dyn",          "co",            "co",           "fv3_history",  "all",  .false.,  "none",  2
 #"gfs_dyn",         "o3_ave",        "o3_ave",        "fv3_history",   "all",  .false.,  "none",  2
 #"gfs_dyn",         "no_ave",        "no_ave",        "fv3_history",   "all",  .false.,  "none",  2
 #"gfs_dyn",         "no2_ave",       "no2_ave",       "fv3_history",   "all",  .false.,  "none",  2

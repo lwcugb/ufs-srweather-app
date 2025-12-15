@@ -36,6 +36,21 @@
            "units",        "m2/s2"
        "profile_type", "fixed", "surface_value=0.0" /
 # prognostic air quality tracers
+ "TRACER", "atmos_mod", "so2"
+           "longname",  "sulfur dioxide"
+           "units",     "ppmV"
+           "tracer_usage", "chemistry"
+           "profile_type", "fixed", "surface_value=1.e-7" /
+ "TRACER", "atmos_mod", "h2o2"
+           "longname",  "hydrogen peroxide"
+           "units",     "ppmV"
+           "tracer_usage", "chemistry"
+           "profile_type", "fixed", "surface_value=1.e-7" /
+ "TRACER", "atmos_mod", "aso4j"
+           "longname",  "sulfate"
+           "units",     "ug/kg"
+           "tracer_usage", "chemistry"
+           "profile_type", "fixed", "surface_value=1.e-7" /
  "TRACER", "atmos_mod", "seas1"
            "longname",  "seasalt1"
            "units",     "ug/kg"
